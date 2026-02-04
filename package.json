@@ -1,0 +1,19 @@
+{
+  "name": "usdc-pay-skill",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Generate Solana Pay links for USDC payments (hackathon submission)",
+  "main": "src/index.js",
+  "bin": {
+    "usdc-pay": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "demo": "node src/index.js --amount 10"
+  },
+  "dependencies": {
+    "@solana/pay": "^0.2.5",
+    "@solana/web3.js": "^1.95.3",
+    "bignumber.js": "^9.1.2"
+  }
+}
